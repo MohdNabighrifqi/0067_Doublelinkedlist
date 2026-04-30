@@ -26,3 +26,17 @@ public:
     void hapus();
     void searchData();
 };
+
+void DoubleLinkedList::addNode()
+{
+    int nim;
+    string nm;
+    cout << "\nenter the roll number of thr student : ";
+    cin >> nim;
+    cout << "\nenter thr name of the student : ";
+    cin >> nm;
+
+    Node *newNode = new Node(); // step 1
+    newNode->noMhs = nim;       // step 2
+    newNode->nama = nm;         // step 2
+}
